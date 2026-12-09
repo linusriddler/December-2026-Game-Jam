@@ -589,7 +589,7 @@ MeshRenderer:
   m_RenderingLayerMask: 1
   m_RendererPriority: 0
   m_Materials:
-  - {fileID: 2100000, guid: 4437dac31b98a11408f9212c44e8eca0, type: 2}
+  - {fileID: 2100000, guid: dddd51877e0ba10428afcae9d7efc7f7, type: 2}
   m_StaticBatchInfo:
     firstSubMesh: 0
     subMeshCount: 0
@@ -858,12 +858,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 1760318164}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 5dc1a074c53641440b76e3ce35e541aa, type: 3}
+  m_Script: {fileID: 11500000, guid: 801ba78275d96d041b669d1ee12f4358, type: 3}
   m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Player
-  rb: {fileID: 1760318167}
-  moveSpeed: 20
-  rotationSpeed: 200
+  m_EditorClassIdentifier: Assembly-CSharp::AltPlayerMovement
+  sailSpeed: 5
+  turnSpeed: 90
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
