@@ -8,11 +8,8 @@ public class Player : MonoBehaviour
     public float rotationSpeed = 200f;
     void Update()
     {
-        float moveInput = Input.GetAxisRaw("Vertical");
-        float rotateInput = Input.GetAxisRaw("Horizontal");
+        float moveInput = Input.GetAxisRaw("Horizontal");
 
-        rb.linearVelocity = (Vector2)transform.up * moveInput * moveSpeed;
-
-        rb.angularVelocity = -rotateInput * rotationSpeed;
+        rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
     }
 }
