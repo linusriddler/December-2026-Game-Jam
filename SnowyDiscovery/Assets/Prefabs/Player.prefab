@@ -15,7 +15,7 @@ GameObject:
   - component: {fileID: 8135630818504156973}
   m_Layer: 0
   m_Name: Player
-  m_TagString: Untagged
+  m_TagString: Player
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -60,8 +60,8 @@ Rigidbody2D:
     m_Bits: 0
   m_Interpolate: 0
   m_SleepingMode: 1
-  m_CollisionDetection: 0
-  m_Constraints: 0
+  m_CollisionDetection: 1
+  m_Constraints: 6
 --- !u!212 &7276602793963175575
 SpriteRenderer:
   serializedVersion: 2
@@ -111,7 +111,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 166d5fed741080d418bcf9cbb872fd99, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 25a5132311d7eae4381f950184b2faad, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -155,17 +155,17 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0.0010740161, y: -0.094652414}
+  m_Offset: {x: -0.056648016, y: -0.0237557}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 1.1, y: 2}
+    oldSize: {x: 2.8, y: 2.6}
     newSize: {x: 38.399998, y: 21.599998}
     adaptiveTilingThreshold: 0.5
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 0.71149695, y: 1.4259286}
+  m_Size: {x: 0.89269114, y: 1.8484552}
   m_EdgeRadius: 0
 --- !u!114 &8135630818504156973
 MonoBehaviour:
@@ -180,5 +180,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Player
   rb: {fileID: 5003187704600067850}
-  moveSpeed: 20
+  moveSpeed: 35
   rotationSpeed: 200
+  Ship: {fileID: 9124759430205822198}
+  Cannonball: {fileID: 3957728606488027456, guid: 35da5de69f2637149b8c308fb391072b, type: 3}
