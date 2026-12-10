@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class Iceberg : MonoBehaviour
 {
-    public float moveSpeed = 2f;
+    public float moveSpeed = Random.Range(5f, 30f);
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -14,4 +14,5 @@ public class Iceberg : MonoBehaviour
     {
         transform.Translate(Vector2.down * moveSpeed * Time.deltaTime);
     }
+
 }
