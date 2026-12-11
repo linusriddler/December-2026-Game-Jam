@@ -14,4 +14,11 @@ public class Iceberg : MonoBehaviour
     {
         transform.Translate(Vector2.down * moveSpeed * Time.deltaTime);
     }
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Boundary"))
+        {
+            Destroy(gameObject);
+        }
+    }
 }

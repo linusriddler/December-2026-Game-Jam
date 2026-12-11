@@ -3,7 +3,6 @@ using UnityEngine;
 public class Cannonball : MonoBehaviour
 {
     public float moveSpeed;
-    public GameObject CannonBall;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -13,14 +12,13 @@ public class Cannonball : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(Vector2.up * moveSpeed * Time.deltaTime);
-        Destroy();
+        transform.Translate(Vector2.down * moveSpeed * Time.deltaTime);
     }
-    void Destroy()
+    void OnTriggerEnter2D(Collider2D collision)
     {
-        if (collision.gameObject.CompareTag("Bound"))
+        if (collision.gameObject.CompareTag("Boundary"))
         {
-            Destroy(CannonBall);
+            Destroy(gameObject);
         }
     }
 }

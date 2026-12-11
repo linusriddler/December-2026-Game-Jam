@@ -1,6 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 
+
 public class Player : MonoBehaviour
 {
     public Rigidbody2D rb;
@@ -8,18 +9,21 @@ public class Player : MonoBehaviour
     public float rotationSpeed = 200f;
     public GameObject Ship;
     public GameObject Cannonball;
-    public 
+    public float cannonballCooldown;
+    public float nextFireTime;
+    public Animator anim;
 
     void Update()
     {
         float moveInput = Input.GetAxisRaw("Horizontal");
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
-        if (Input.GetKeyDown(KeyCode.Space))
+        if (Input.GetKeyDown(KeyCode.Space) && Time.time >= nextFireTime)
         {
-            Instantiate(Cannonball, transform.position + new Vector3(0,5,0), transform.rotation);
+            Instantiate (Cannonball,transform.position + new Vector3(0, 5, 0),transform.rotation * Quaternion.Euler(0, 0, 180));
+            nextFireTime = Time.time + cannonballCooldown;
         }
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+    private void OnTriggerEnter2D(Collider2D collision)
     {
         if (collision.gameObject.CompareTag("Iceberg"))
             {
