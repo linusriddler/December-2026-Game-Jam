@@ -189,6 +189,8 @@ MonoBehaviour:
   cannonballCooldown: 0.5
   nextFireTime: 0.5
   anim: {fileID: 0}
+  shipRenderer: {fileID: 7276602793963175575}
+  shipwreckSprite: {fileID: 21300000, guid: d51ba66d5c60e0e42882dfc9bb7e6ac5, type: 3}
 --- !u!95 &8104723670851159316
 Animator:
   serializedVersion: 7
