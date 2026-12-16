@@ -5,6 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Iceberg
+  - Boundary
   layers:
   - Default
   - TransparentFX

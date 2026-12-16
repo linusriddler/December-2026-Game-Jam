@@ -1,5 +1,7 @@
-using Unity.VisualScripting;
+
 using UnityEngine;
+using TMPro;
+using UnityEngine.SceneManagement;
 
 public class Player : MonoBehaviour
 {
@@ -7,14 +9,85 @@ public class Player : MonoBehaviour
     public float moveSpeed = 5f;
     public float rotationSpeed = 200f;
     public GameObject Ship;
+    public GameObject Cannonball;
+    public float cannonballCooldown;
+    public float nextFireTime;
+    public Animator anim;
+
+    [Header("Shipwreck")]
+    public SpriteRenderer shipRenderer;
+    public Sprite shipwreckSprite;
+    private bool isDead = false;
+
+    [Header("Game Over UI")]
+    public GameObject gameOverPanel;
+
+    [Header("Distance Counter")]
+    public TMP_Text distanceText;
+    public float distancePerSecond = 10f;
+    private float distance = 0f;
+
+    void Start()
+    {
+        Time.timeScale = 1f;
+        gameOverPanel.SetActive(false);
+        distanceText.text = "DISTANCE: 000000";
+    }
 
     void Update()
     {
+        if (isDead)
+        {
+            return;
+        }
+        distance += distancePerSecond * Time.deltaTime;
+        distanceText.text = "DISTANCE: " + Mathf.FloorToInt(distance).ToString("D6");
         float moveInput = Input.GetAxisRaw("Horizontal");
         rb.linearVelocity = new Vector2(moveInput * moveSpeed, rb.linearVelocity.y);
+
+        // Cannonball
+        if (Input.GetKeyDown(KeyCode.Space) &&
+            Time.time >= nextFireTime)
+        {
+            Instantiate(Cannonball,transform.position + new Vector3(0, 5, 0),transform.rotation * Quaternion.Euler(0, 0, 180)
+            );
+            nextFireTime = Time.time + cannonballCooldown;
+        }
     }
-    private void OnCollisionEnter2D(Collision2D collision)
+
+    private void OnTriggerEnter2D(Collider2D collision)
     {
-        Destroy(Ship);
+        if (collision.gameObject.CompareTag("Iceberg") && !isDead)
+        {
+            Shipwreck();
+        }
+    }
+    private void Shipwreck()
+    {
+        isDead = true;
+        rb.linearVelocity = Vector2.zero;
+        rb.angularVelocity = 0f;
+        rb.simulated = false;
+        if (anim != null)
+        {
+            anim.enabled = false;
+        }
+        shipRenderer.sprite = shipwreckSprite;
+        gameOverPanel.SetActive(true);
+        Time.timeScale = 0f;
+    }
+    public void RestartGame()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene(SceneManager.GetActiveScene().name);
+    }
+    public void ReturnToMainMenu()
+    {
+        Time.timeScale = 1f;
+        SceneManager.LoadScene("MainMenu");
+    }
+    public void QuitGame()
+    {
+        Application.Quit();
     }
 }

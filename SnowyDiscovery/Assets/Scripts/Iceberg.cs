@@ -2,19 +2,23 @@ using UnityEngine;
 
 public class Iceberg : MonoBehaviour
 {
-    public float minSpeed = 5f;
-    public float maxSpeed = 30f;
-    private float randomSpeed;
+    public float moveSpeed = 2f;
     // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        randomSpeed = Random.Range(minSpeed, maxSpeed);
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-        transform.Translate(Vector2.down * randomSpeed * Time.deltaTime);
+        transform.Translate(Vector2.down * moveSpeed * Time.deltaTime);
     }
-
+    void OnTriggerEnter2D(Collider2D collision)
+    {
+        if (collision.gameObject.CompareTag("Boundary"))
+        {
+            Destroy(gameObject);
+        }
+    }
 }
