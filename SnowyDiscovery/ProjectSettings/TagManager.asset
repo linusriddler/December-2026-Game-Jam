@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Iceberg
   - Boundary
+  - Cannonball
   layers:
   - Default
   - TransparentFX

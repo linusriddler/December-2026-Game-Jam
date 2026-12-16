@@ -60,4 +60,4 @@ MonoBehaviour:
   spawnPoint: {fileID: 8401995266403818133}
   minX: -70
   maxX: 150
-  spawnInterval: 3
+  spawnInterval: 1.2

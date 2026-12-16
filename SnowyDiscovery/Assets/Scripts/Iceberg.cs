@@ -20,5 +20,9 @@ public class Iceberg : MonoBehaviour
         {
             Destroy(gameObject);
         }
+        if (collision.gameObject.CompareTag("Cannonball"))
+        {
+            gameObject.tag = "Broken";
+        }
     }
 }
