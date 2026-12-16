@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 8674630610749227747}
   - component: {fileID: 3059909665819250020}
   - component: {fileID: 7542862336953270712}
-  - component: {fileID: 8823542409442749653}
   - component: {fileID: 8813339331101889437}
+  - component: {fileID: 8519153964093737676}
   m_Layer: 0
   m_Name: Iced Berg 1
   m_TagString: Iceberg
@@ -121,8 +121,21 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!61 &8823542409442749653
-BoxCollider2D:
+--- !u!114 &8813339331101889437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7113703239174534279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3462d27013015574f9ff82b9a05dbff4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Iceberg
+  moveSpeed: 30
+--- !u!60 &8519153964093737676
+PolygonCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -155,7 +168,7 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.004166007, y: -0.14271325}
+  m_Offset: {x: 0, y: 0}
   m_SpriteTilingProperty:
     border: {x: 0, y: 0, z: 0, w: 0}
     pivot: {x: 0.5, y: 0.5}
@@ -165,18 +178,35 @@ BoxCollider2D:
     drawMode: 0
     adaptiveTiling: 0
   m_AutoTiling: 0
-  m_Size: {x: 3.1506312, y: 1.3298069}
-  m_EdgeRadius: 0
---- !u!114 &8813339331101889437
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7113703239174534279}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3462d27013015574f9ff82b9a05dbff4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Iceberg
-  moveSpeed: 30
+  m_Points:
+    m_Paths:
+    - - {x: 1.09, y: -0.63}
+      - {x: 1.26, y: -0.64}
+      - {x: 1.29, y: -0.53}
+      - {x: 1.55, y: -0.52}
+      - {x: 1.5699999, y: -0.5}
+      - {x: 1.5699999, y: -0.29999998}
+      - {x: 1.55, y: -0.28}
+      - {x: 1.4399999, y: -0.26}
+      - {x: 1.16, y: -0.16}
+      - {x: 0.69, y: 0.01}
+      - {x: 0.65999997, y: 0.14}
+      - {x: 0.59, y: 0.21}
+      - {x: 0.37, y: 0.44}
+      - {x: 0.099999994, y: 0.63}
+      - {x: -0.14999999, y: 0.82}
+      - {x: -0.48, y: 0.82}
+      - {x: -0.59, y: 0.61}
+      - {x: -0.66999996, y: 0.32999998}
+      - {x: -0.85999995, y: 0.24}
+      - {x: -1.0699999, y: 0.04}
+      - {x: -1.1899999, y: -0.19}
+      - {x: -1.37, y: -0.26}
+      - {x: -1.5699999, y: -0.39}
+      - {x: -1.5699999, y: -0.53}
+      - {x: -1.4599999, y: -0.63}
+      - {x: -1.06, y: -0.82}
+      - {x: 0.66999996, y: -0.82}
+      - {x: 0.69, y: -0.72999996}
+      - {x: 1.06, y: -0.74}
+  m_UseDelaunayMesh: 1

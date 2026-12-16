@@ -11,8 +11,8 @@ GameObject:
   - component: {fileID: 8674630610749227747}
   - component: {fileID: 3059909665819250020}
   - component: {fileID: 7542862336953270712}
-  - component: {fileID: 8823542409442749653}
   - component: {fileID: 8813339331101889437}
+  - component: {fileID: 2044540472538884350}
   m_Layer: 0
   m_Name: Iced Berg 3
   m_TagString: Iceberg
@@ -121,8 +121,21 @@ SpriteRenderer:
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
---- !u!61 &8823542409442749653
-BoxCollider2D:
+--- !u!114 &8813339331101889437
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7113703239174534279}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3462d27013015574f9ff82b9a05dbff4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::Iceberg
+  moveSpeed: 30
+--- !u!68 &2044540472538884350
+EdgeCollider2D:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}
   m_PrefabInstance: {fileID: 0}
@@ -155,28 +168,16 @@ BoxCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: -0.0644654, y: -0.14635253}
-  m_SpriteTilingProperty:
-    border: {x: 0, y: 0, z: 0, w: 0}
-    pivot: {x: 0.5, y: 0.5}
-    oldSize: {x: 6.5, y: 3.7}
-    newSize: {x: 38.399998, y: 21.599998}
-    adaptiveTilingThreshold: 0.5
-    drawMode: 0
-    adaptiveTiling: 0
-  m_AutoTiling: 0
-  m_Size: {x: 6.092493, y: 3.3994603}
+  m_Offset: {x: 0, y: 0}
   m_EdgeRadius: 0
---- !u!114 &8813339331101889437
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 7113703239174534279}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 3462d27013015574f9ff82b9a05dbff4, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::Iceberg
-  moveSpeed: 30
+  m_Points:
+  - {x: -2.8559206, y: -1.4000442}
+  - {x: -0.64598054, y: 1.7190453}
+  - {x: 0.11714542, y: -0.03232658}
+  - {x: 2.4518251, y: -1.3840194}
+  - {x: -2.3781135, y: -1.3907694}
+  - {x: 2.5659087, y: -1.5860348}
+  m_AdjacentStartPoint: {x: 0, y: 0}
+  m_AdjacentEndPoint: {x: 0, y: 0}
+  m_UseAdjacentStartPoint: 0
+  m_UseAdjacentEndPoint: 0

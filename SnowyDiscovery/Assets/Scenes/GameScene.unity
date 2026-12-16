@@ -1694,6 +1694,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 4618869737274400828, guid: d69e053e29727594f82efefd204f192e, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -98.5
+      objectReference: {fileID: 0}
+    - target: {fileID: 5246459383641680746, guid: d69e053e29727594f82efefd204f192e, type: 3}
+      propertyPath: m_Name
+      value: Destruction Floor
+      objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
@@ -1708,40 +1716,12 @@ PrefabInstance:
     m_TransformParent: {fileID: 0}
     m_Modifications:
     - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: prefabList.Array.size
-      value: 12
+      propertyPath: spawnInterval
+      value: 1.2
       objectReference: {fileID: 0}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[5]'
-      value: 
-      objectReference: {fileID: 6000236096417240687, guid: 1840a49ee07364442990f638e16b858d, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[6]'
-      value: 
-      objectReference: {fileID: 581275034529339507, guid: d86a8166a36d7f0419b5e0804150fe69, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[7]'
-      value: 
-      objectReference: {fileID: 7113703239174534279, guid: 538831e5fd3ca8d49acf5ae5d0d33d7a, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[8]'
-      value: 
-      objectReference: {fileID: 7113703239174534279, guid: 09cf020b8295bfa45bf3e95ae199f97b, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[9]'
-      value: 
-      objectReference: {fileID: 5011625820366138998, guid: 13e69ffd2a306d64d9dff242bd31e28a, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[10]'
-      value: 
-      objectReference: {fileID: 302726539015947532, guid: 2feeef60dcf49aa4ba22456c1b8dc014, type: 3}
-    - target: {fileID: 450013826253786223, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
-      propertyPath: 'prefabList.Array.data[11]'
-      value: 
-      objectReference: {fileID: 581275034529339507, guid: 0338d636e758c0645b371c2a85a18f25, type: 3}
     - target: {fileID: 3732892073218136055, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
       propertyPath: m_Name
-      value: SpawnManager (feel free to replace if you have something better Maddox)
+      value: SpawnManager
       objectReference: {fileID: 0}
     - target: {fileID: 8401995266403818133, guid: 42e089c25a50f37429b5c917a8d335ce, type: 3}
       propertyPath: m_LocalPosition.x

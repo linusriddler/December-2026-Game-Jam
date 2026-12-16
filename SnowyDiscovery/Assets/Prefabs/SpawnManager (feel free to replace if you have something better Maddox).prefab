@@ -50,6 +50,13 @@ MonoBehaviour:
   - {fileID: 7113703239174534279, guid: 869f82afa1ca0c84dbdd38ba6f3a2389, type: 3}
   - {fileID: 581275034529339507, guid: 9f6a162e81edef240ad4623c3419ea7a, type: 3}
   - {fileID: 302726539015947532, guid: aecb986e73c6fe24caf926b765c25fb8, type: 3}
+  - {fileID: 6000236096417240687, guid: 1840a49ee07364442990f638e16b858d, type: 3}
+  - {fileID: 581275034529339507, guid: d86a8166a36d7f0419b5e0804150fe69, type: 3}
+  - {fileID: 7113703239174534279, guid: 538831e5fd3ca8d49acf5ae5d0d33d7a, type: 3}
+  - {fileID: 7113703239174534279, guid: 09cf020b8295bfa45bf3e95ae199f97b, type: 3}
+  - {fileID: 5011625820366138998, guid: 13e69ffd2a306d64d9dff242bd31e28a, type: 3}
+  - {fileID: 302726539015947532, guid: 2feeef60dcf49aa4ba22456c1b8dc014, type: 3}
+  - {fileID: 581275034529339507, guid: 0338d636e758c0645b371c2a85a18f25, type: 3}
   spawnPoint: {fileID: 8401995266403818133}
   minX: -70
   maxX: 150
