@@ -69,8 +69,8 @@ MonoBehaviour:
     y: 0
     width: 295
     height: 933
-  m_MinSize: {x: 275, y: 50}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 276, y: 76}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 14}
   m_Panes:
   - {fileID: 14}
@@ -95,8 +95,8 @@ MonoBehaviour:
     y: 0
     width: 304
     height: 694
-  m_MinSize: {x: 200, y: 200}
-  m_MaxSize: {x: 4000, y: 4000}
+  m_MinSize: {x: 201, y: 226}
+  m_MaxSize: {x: 4001, y: 4026}
   m_ActualView: {fileID: 15}
   m_Panes:
   - {fileID: 15}
@@ -594,7 +594,7 @@ MonoBehaviour:
     m_SkipHidden: 0
     m_SearchArea: 1
     m_Folders:
-    - Assets/Prefabs
+    - Assets
     m_Globs: []
     m_ProductIds: 
     m_AnyWithAssetOrigin: 0
@@ -604,7 +604,7 @@ MonoBehaviour:
   m_ViewMode: 1
   m_StartGridSize: 50
   m_LastFolders:
-  - Assets/Prefabs
+  - Assets
   m_LastFoldersGridSize: 50
   m_LastProjectPath: C:\Users\02LINUS.RIDDLE\Linus Riddle\Unity\Repositories\December
     2026 Game Jam\SnowyDiscovery
@@ -614,12 +614,14 @@ MonoBehaviour:
   m_FolderTreeState:
     scrollPos: {x: 0, y: 0}
     m_SelectedIDs:
-    - m_Data: 46552
+    - m_Data: 46502
     m_LastClickedID:
-      m_Data: 46552
+      m_Data: 46502
     m_ExpandedIDs:
     - m_Data: 0
-    - m_Data: 46550
+    - m_Data: 46502
+    - m_Data: 46506
+    - m_Data: 48000
     - m_Data: 1000000000
     m_RenameOverlay:
       m_UserAcceptedRename: 0
@@ -679,9 +681,8 @@ MonoBehaviour:
       m_Icon: {fileID: 0}
       m_ResourceFile: 
   m_ListAreaState:
-    m_SelectedInstanceIDs:
-    - m_Data: 46010
-    m_LastClickedInstanceID: 46010
+    m_SelectedInstanceIDs: []
+    m_LastClickedInstanceID: 0
     m_HadKeyboardFocusLastEvent: 1
     m_ExpandedInstanceIDs: []
     m_RenameOverlay:
@@ -701,7 +702,7 @@ MonoBehaviour:
       m_OriginalEventType: 11
       m_IsRenamingFilename: 1
       m_TrimLeadingAndTrailingWhitespace: 0
-      m_ClientGUIView: {fileID: 0}
+      m_ClientGUIView: {fileID: 5}
     m_CreateAssetUtility:
       m_EndAction: {fileID: 0}
       m_InstanceID: 0
@@ -805,13 +806,11 @@ MonoBehaviour:
   m_SceneHierarchy:
     m_TreeViewState:
       scrollPos: {x: 0, y: 0}
-      m_SelectedIDs:
-      - m_Data: 46010
+      m_SelectedIDs: []
       m_LastClickedID:
-        m_Data: 46010
+        m_Data: 0
       m_ExpandedIDs:
-      - m_Data: -1402
-      - m_Data: -1400
+      - m_Data: -1292
       m_RenameOverlay:
         m_UserAcceptedRename: 0
         m_Name: 
@@ -1278,9 +1277,9 @@ MonoBehaviour:
   m_AudioPlay: 0
   m_DebugDrawModesUseInteractiveLightBakingData: 0
   m_Position:
-    m_Target: {x: 535.0083, y: -714.56824, z: 1460.1681}
+    m_Target: {x: 127.53951, y: -3.0004883, z: 1969.8783}
     speed: 2
-    m_Value: {x: 535.0083, y: -714.56824, z: 1460.1681}
+    m_Value: {x: 127.53951, y: -3.0004883, z: 1969.8783}
   m_RenderMode: 0
   m_CameraMode:
     drawMode: 0
@@ -1326,13 +1325,13 @@ MonoBehaviour:
     m_GridAxis: 1
     m_gridOpacity: 0.5
   m_Rotation:
-    m_Target: {x: 0.20579642, y: 0.15186153, z: -0.032304328, w: 0.96620876}
+    m_Target: {x: 0.01634927, y: 0.017886074, z: -0.0002527959, w: 0.99971473}
     speed: 2
-    m_Value: {x: 0.20579468, y: 0.15186025, z: -0.032304056, w: 0.9662006}
+    m_Value: {x: 0.020848108, y: 0.016385153, z: -0.00030200827, w: 0.9996484}
   m_Size:
-    m_Target: 952.7221
+    m_Target: 1136.1389
     speed: 2
-    m_Value: 952.7221
+    m_Value: 1087.2142
   m_Ortho:
     m_Target: 0
     speed: 2
@@ -1490,10 +1489,10 @@ MonoBehaviour:
     m_TextWithWhitespace: "Console\u200B"
   m_Pos:
     serializedVersion: 2
-    x: 2249
-    y: 726.5
-    width: 920
-    height: 250
+    x: 0
+    y: 773
+    width: 1624
+    height: 213
   m_SerializedDataModeController:
     m_DataMode: 0
     m_PreferredDataMode: 0

@@ -1094,6 +1094,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::MainMenu
   sceneName: MainMenu
+--- !u!212 &1595184786 stripped
+SpriteRenderer:
+  m_CorrespondingSourceObject: {fileID: 3394821844779130593, guid: aecb986e73c6fe24caf926b765c25fb8, type: 3}
+  m_PrefabInstance: {fileID: 8639999092727393897}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1708656001
 GameObject:
   m_ObjectHideFlags: 0
@@ -1572,6 +1577,10 @@ PrefabInstance:
       propertyPath: gameOverPanel
       value: 
       objectReference: {fileID: 93009534}
+    - target: {fileID: 8135630818504156973, guid: 04c3230d0214d7942ab726d7c4d24960, type: 3}
+      propertyPath: cannonballCooldown
+      value: 2
+      objectReference: {fileID: 0}
     - target: {fileID: 9124759430205822198, guid: 04c3230d0214d7942ab726d7c4d24960, type: 3}
       propertyPath: m_Name
       value: Player
@@ -1816,6 +1825,14 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 7011704593173799475, guid: aecb986e73c6fe24caf926b765c25fb8, type: 3}
+      propertyPath: Broken
+      value: 
+      objectReference: {fileID: 0}
+    - target: {fileID: 7011704593173799475, guid: aecb986e73c6fe24caf926b765c25fb8, type: 3}
+      propertyPath: IcebergRenderer
+      value: 
+      objectReference: {fileID: 1595184786}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
