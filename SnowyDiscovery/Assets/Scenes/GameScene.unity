@@ -1711,6 +1711,10 @@ PrefabInstance:
       propertyPath: m_Name
       value: Destruction Floor
       objectReference: {fileID: 0}
+    - target: {fileID: 5928651350081063944, guid: d69e053e29727594f82efefd204f192e, type: 3}
+      propertyPath: 'm_Materials.Array.data[0]'
+      value: 
+      objectReference: {fileID: 2100000, guid: b7b784ae565089d4492e2d28ab503c49, type: 2}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
